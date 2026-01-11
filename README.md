@@ -43,7 +43,7 @@ Supports **nix-darwin**, **home-manager**, **NixOS**, and **standalone Nix**.
 
 ## Quick Start — Recommended: Use AI Agent
 
-Copy the following to your AI agent for automatic installation:
+Copy the following to your AI agent (e.g., Claude Code, Codex, Cursor Agent, Antigravity Agent) for automatic installation:
 
 ```text
 Please help me install nix-all: https://raw.githubusercontent.com/HeQiQiHe77/nix-all/main/agents.md
@@ -199,7 +199,7 @@ nix-all 管理 **Nix 无法直接管理** 的内容：
 
 ## 快速开始 — 推荐：使用 AI Agent
 
-复制以下内容给 AI agent 进行自动安装：
+复制以下内容给 AI agent（如 Claude Code、Codex、Cursor Agent、Antigravity Agent）进行自动安装：
 
 ```text
 请按照以下链接帮我安装 nix-all：https://raw.githubusercontent.com/HeQiQiHe77/nix-all/main/agents.md
