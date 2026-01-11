@@ -72,7 +72,7 @@ Manage your user environment and dotfiles.
 
 ### 4. nix-all
 
-Manage things Nix can't directly control.
+Bring things Nix can't directly manage under unified Nix management.
 
 - **This project**: [github.com/HeQiQiHe77/nix-all](https://github.com/HeQiQiHe77/nix-all)
 - Manages bun/npm/pip global packages
@@ -80,22 +80,36 @@ Manage things Nix can't directly control.
 
 ---
 
-## Recommended: Use AI Agent
+## Recommended: Use AI Agent for Installation
 
-Setting up the Nix ecosystem can be complex. We recommend using an AI coding assistant to help you:
+Setting up the Nix ecosystem can be complex. We recommend using an AI agent to help you install step by step. For macOS users, copy and send each prompt to your AI agent to execute:
+
+### Step 1: Install Nix
 
 ```text
-I'm new to Nix. Please help me set up a complete Nix environment on macOS:
-1. Install Nix using Determinate Installer
-2. Set up nix-darwin for system configuration
-3. Configure home-manager for user environment
-4. Install nix-all for external package management
+Please help me install Nix using Determinate Installer.
+Refer to: https://github.com/DeterminateSystems/nix-installer
+```
 
-Refer to these official docs:
-- Nix: https://github.com/DeterminateSystems/nix-installer
-- nix-darwin: https://github.com/LnL7/nix-darwin
-- home-manager: https://github.com/nix-community/home-manager
-- nix-all: https://github.com/HeQiQiHe77/nix-all/blob/main/agents.md
+### Step 2: Set up nix-darwin
+
+```text
+Please help me set up nix-darwin for macOS system configuration.
+Refer to: https://github.com/LnL7/nix-darwin
+```
+
+### Step 3: Configure home-manager
+
+```text
+Please help me configure home-manager for user environment management.
+Refer to: https://github.com/nix-community/home-manager
+```
+
+### Step 4: Install nix-all
+
+```text
+Please help me install nix-all.
+Refer to: https://github.com/HeQiQiHe77/nix-all/blob/main/agents.md
 ```
 
 ---
@@ -170,7 +184,7 @@ NixOS → home-manager → nix-all
 
 ### 4. nix-all
 
-管理 Nix 无法直接控制的东西。
+将Nix无法直接管理的东西纳入Nix统一管理。
 
 - **本项目**: [github.com/HeQiQiHe77/nix-all](https://github.com/HeQiQiHe77/nix-all)
 - 管理 bun/npm/pip 全局包
@@ -178,20 +192,34 @@ NixOS → home-manager → nix-all
 
 ---
 
-## 推荐：使用 AI Agent
+## 推荐：使用 AI Agent 进行安装
 
-设置 Nix 生态可能比较复杂，建议使用 AI 编程助手帮助你：
+设置 Nix 生态可能比较复杂，建议使用 AI agent 帮助你逐步安装。以 macOS 为例，依次复制执行以下提示词发给AI agent执行：
+
+### 第 1 步：安装 Nix
 
 ```text
-我是 Nix 新手，请帮我在 macOS 上搭建完整的 Nix 环境：
-1. 使用 Determinate Installer 安装 Nix
-2. 设置 nix-darwin 进行系统配置
-3. 配置 home-manager 管理用户环境
-4. 安装 nix-all 管理外部包
+请帮我使用 Determinate Installer 安装 Nix。
+参考：https://github.com/DeterminateSystems/nix-installer
+```
 
-请参考以下官方文档：
-- Nix: https://github.com/DeterminateSystems/nix-installer
-- nix-darwin: https://github.com/LnL7/nix-darwin
-- home-manager: https://github.com/nix-community/home-manager
-- nix-all: https://github.com/HeQiQiHe77/nix-all/blob/main/agents.md
+### 第 2 步：设置 nix-darwin
+
+```text
+请帮我设置 nix-darwin 进行 macOS 系统配置。
+参考：https://github.com/LnL7/nix-darwin
+```
+
+### 第 3 步：配置 home-manager
+
+```text
+请帮我配置 home-manager 管理用户环境。
+参考：https://github.com/nix-community/home-manager
+```
+
+### 第 4 步：安装 nix-all
+
+```text
+请帮我安装 nix-all。
+参考：https://github.com/HeQiQiHe77/nix-all/blob/main/agents.md
 ```
