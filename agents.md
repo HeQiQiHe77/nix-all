@@ -11,8 +11,27 @@ nix-all manages external package managers through Nix:
 
 ## Prerequisites Check
 
+**IMPORTANT: Run this check first!**
+
 ```bash
-nix --version        # Verify Nix is installed
+nix --version
+```
+
+### If Nix is NOT installed:
+
+**STOP HERE.** The user needs to set up the Nix ecosystem first.
+
+Guide them to: `https://github.com/HeQiQiHe77/nix-all/blob/main/docs/nix-ecosystem-guide.md`
+
+Inform the user:
+
+> You don't have Nix installed yet. Please read the **[Nix Ecosystem Guide](https://github.com/HeQiQiHe77/nix-all/blob/main/docs/nix-ecosystem-guide.md)** first to understand what tools you need, then come back to install nix-all.
+
+### If Nix IS installed:
+
+Continue with the installation below.
+
+```bash
 bun --version        # Check if Bun is installed (optional)
 ```
 

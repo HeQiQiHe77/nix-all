@@ -11,6 +11,8 @@
 [![Nix](https://img.shields.io/badge/Nix-5277C3?logo=nixos&logoColor=white)](https://nixos.org)
 [![Bun](https://img.shields.io/badge/Bun-000000?logo=bun&logoColor=white)](https://bun.sh)
 
+📘 **New to Nix?** [Read the Nix Ecosystem Guide →](./docs/nix-ecosystem-guide.md)
+
 ## What is nix-all?
 
 **nix-all** manages external package managers and manual installations through Nix, providing a single source of truth for your development environment.
@@ -166,6 +168,8 @@ nix-all bun --help
 # nix-all（中文）
 
 > 用 Nix 声明式统一管理 bun、npm、pip 等安装的全局包，以及统一记录其他无法被 Nix 自动安装的安装项。
+
+📘 **Nix 新手？** [阅读Nix生态指南 →](./docs/nix-ecosystem-guide.md)
 
 ## 什么是 nix-all？
 
